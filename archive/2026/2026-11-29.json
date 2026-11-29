@@ -172,5 +172,101 @@
         "url": "https://mp.weixin.qq.com/s/tZtko3R0xb_4bXewS4bOhg",
         "source": "Doonsec",
         "date_added": "2026-11-29"
+    },
+    {
+        "title": "AI 在渗透测试中的使用调查",
+        "url": "https://mp.weixin.qq.com/s/r0eUUDXG_FNzOrA2wYd3Ow",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "代码审计之基于diff的漏洞追踪",
+        "url": "https://mp.weixin.qq.com/s/pq8-WABqMLsFfS3PUktZNw",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "「eBPF热补丁+AI Agent防护拆解：OpenAI与Cisco开源的Shirudo，不重启也能堵漏洞」",
+        "url": "https://mp.weixin.qq.com/s/EOegGZ0fFdLYPJOJCBJ9Ag",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "人民公安报评论员：深化国际执法合作 为全球治理注入持久安全力量",
+        "url": "https://mp.weixin.qq.com/s/TuB1MSiqooATo_iauTxJLg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "DeepSeek Harness 渗透测试插件来了！",
+        "url": "https://mp.weixin.qq.com/s/KD_3xvoejhgohrjkVDlEjg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "美国大学理事会系统遭黑客入侵 部分用户账号信息泄露",
+        "url": "https://mp.weixin.qq.com/s/pFfRU3I3RvVHRP2KwUY1yQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "一个域用户权限就能掀翻整张内网：这台C++神器自动摸排全网机器的弱口令、本地管理员组和三类委派",
+        "url": "https://mp.weixin.qq.com/s/RalbG224bNz7SHiUThgw1A",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "漏洞复现 | 用友NC ncmsgservlet 存在反序列化RCE漏洞",
+        "url": "https://mp.weixin.qq.com/s/s6r1KBo5Q1gItrsxqM0vGg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "垃圾0day弱智0day没地方交？看这里！",
+        "url": "https://mp.weixin.qq.com/s/Cu4pAKOF35JJwa8usRXCyQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "NVIDIA 数据泄露事件: 攻击者(Gentlemen)指控泄露涉及核心知识产权、供应链系统及内部网络",
+        "url": "https://mp.weixin.qq.com/s/XGkv_2VwKADEkAs3Zha1zA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "SignDrop：一个 Windows 签名防护机制，为什么反而变成了 SYSTEM 提权入口",
+        "url": "https://mp.weixin.qq.com/s/7cJYl-CZwvj1I1PFdBvtkA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "Cacti 1.2.31 零日曝光：4 个 HTTP 请求拿下监控服务器，PoC 已公开且无补丁",
+        "url": "https://mp.weixin.qq.com/s/19rzCaJFAE28uCvW3zzPSg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "Pentest Swarm AI：会自己动手验证漏洞的自主渗透测试集群",
+        "url": "https://mp.weixin.qq.com/s/bSNlKqeWXes3tE-13NAHWg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "12 年前的 Linux 内核漏洞允许黑客无需密码接管服务器",
+        "url": "https://mp.weixin.qq.com/s/GKe2vbWx2dzZN3yfo1zlIg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "AI代理权限继承缺失导致越权操作漏洞",
+        "url": "https://mp.weixin.qq.com/s/oE8Hx6EhwseGIIdiSQWvVA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "GeoServer 预认证RCE五步链深度分析（CVE-2026-120705，附PoC）",
+        "url": "https://mp.weixin.qq.com/s/-ZdgBF0j_dH0V_bYuSmEjQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
     }
 ]
