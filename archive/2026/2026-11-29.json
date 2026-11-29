@@ -1,0 +1,176 @@
+[
+    {
+        "title": "黑客在被入侵的 WordPress 网站上隐藏了 13 个 ClickFix 注入程序和 7 个恶意加载器",
+        "url": "https://mp.weixin.qq.com/s/MVqejFgjVjyxdlmVCokqzA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "黑客可能利用伪装成可信代理的VMcloudor后门控制国内Linux云服务器",
+        "url": "https://mp.weixin.qq.com/s/jM6dR0eo-EpDK3ECbuYdtg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "仍有 880 万个 NGINX 服务可能面临严重的 NGINX2Root 漏洞风险",
+        "url": "https://mp.weixin.qq.com/s/Jf8jJ8qTbEbzAHS5zQkKkw",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "AI 渗透 Agent 的保证业务及自身安全的六道硬隔离介绍",
+        "url": "https://mp.weixin.qq.com/s/30qAw_MOpBiIGhhWfVFbsQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "FastMCP OpenAPI 路径穿越到认证 SSRF 漏洞分析",
+        "url": "https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "从资产踩点到 root RCE 一次 xx平台的完整打点思路分享",
+        "url": "https://mp.weixin.qq.com/s/pCwGLTSkdbaHwbJCyK7pHw",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "内网渗透：Earthworm 隧道，从单级穿透到三级级联",
+        "url": "https://mp.weixin.qq.com/s/QNiNCWDCD9PsIZ5kRj320Q",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "Mattermost管理员身份伪装攻击: 一次点击即可实现远程代码执行",
+        "url": "https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞",
+        "url": "https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "手握近亿美元的欧美供应链“白手套”-自由基金",
+        "url": "https://mp.weixin.qq.com/s/ZQZIVrVbMZSAAGA-V43k9w",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "突发！美国空军一云计算平台，遭黑客100%渗透",
+        "url": "https://mp.weixin.qq.com/s/Dw5b9ScePNGqPBfFJ4lkQw",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞",
+        "url": "https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "揭开一次与 ARTEX 相关的在野攻击行动",
+        "url": "https://mp.weixin.qq.com/s/5_VentMulFxbOcdpesQuYA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "macOS CVE-2026-112430：公开的 PoC 漏洞利用 authd 功能将任何本地帐户转换为 root 帐户",
+        "url": "https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "安卓root方案APatch SELinux_hide mmap ABI漏洞分析",
+        "url": "https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "[工具推荐]AI 自主渗透测试系统.从一句话目标到可交付漏洞报告-白泽 BaiZe",
+        "url": "https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "AWS让AI当\\\"黑客\\\"正式上岗：一天能干完过去一个月的渗透测试",
+        "url": "https://mp.weixin.qq.com/s/J_TYIFTfVTBXvbrl2zhvuQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "把 Claude Code 变成漏洞猎手｜Claude-BugHunter 开源安全技能包详解",
+        "url": "https://mp.weixin.qq.com/s/9yA9GO8HCZ-eTn8vG16MRg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "ZeroHunter｜AI 赋能代码安全审计，高效挖掘潜藏漏洞",
+        "url": "https://mp.weixin.qq.com/s/p4asi01-ZZLFEn76ymjQuA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "ChiXiao（赤霄）｜面向红队与渗透测试人员的本地化桌面攻防工作台",
+        "url": "https://mp.weixin.qq.com/s/Q-Mg1wxXqXSAm_gpY2334g",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "PivotHub 链透中枢｜面向 CTF 多层内网场景的开源渗透辅助工具",
+        "url": "https://mp.weixin.qq.com/s/k-NGr7sS_WKARD9mQ_tFUA",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "利用业务特性绕过各种过滤+CSP实现XSS获取$3,000赏金",
+        "url": "https://mp.weixin.qq.com/s/2E66fsQUnB_1seomvlGL6g",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞",
+        "url": "https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28)",
+        "url": "https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "一键RCE核弹级漏洞，无需前置，直接拿权限",
+        "url": "https://mp.weixin.qq.com/s/N3uZXv0Hu1QELbUxVeCiDQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "棱角社区攻防周报第 59 期｜vCenter 认证绕过漏洞遭在野利用",
+        "url": "https://mp.weixin.qq.com/s/TDoH9vGBxnWIWuT6W13_Tg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "27届安全厂商校招就业薪资：安研，攻防，红队，安服，渗透，售前（求分享！！！）",
+        "url": "https://mp.weixin.qq.com/s/atLRgRxtkCOFzmswZ0G1Ww",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "人类联合：以慈善造法、用AI截货的供应链暗网",
+        "url": "https://mp.weixin.qq.com/s/9P3XeVwvY6Up883aa0Fw7Q",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    },
+    {
+        "title": "Cacti QVD-2026-117631 未授权 RCE 代码分析",
+        "url": "https://mp.weixin.qq.com/s/tZtko3R0xb_4bXewS4bOhg",
+        "source": "Doonsec",
+        "date_added": "2026-11-29"
+    }
+]
