@@ -1,0 +1,188 @@
+[
+    {
+        "title": "记一次从SockJS DDP匿名注册到GraphQL命令执行打穿分享",
+        "url": "https://mp.weixin.qq.com/s/Sl1G-KDkFZgzWMiupcLeGw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "RubyGems 远程代码执行漏洞已在最新提交中修复",
+        "url": "https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "青龙面板 dependencies 命令执行漏洞",
+        "url": "https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "韩国邮政遭海外黑客攻击 约11万客户个人信息泄露",
+        "url": "https://mp.weixin.qq.com/s/VdIbMhjQondrjntiIlGNZA",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "DAY 54 · 每天学一个 Kali 工具WhatWeb：别急着扫漏洞，先看清网站用了什么",
+        "url": "https://mp.weixin.qq.com/s/dK-MKGbC9-hEDK720IxqIQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "注意! ! ! 短信死机漏洞来了，一个短信即让安卓手机死机",
+        "url": "https://mp.weixin.qq.com/s/FKvomqk7t_htvhVZism0Jg",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "如何将提示注入隐藏在显而易见的地方",
+        "url": "https://mp.weixin.qq.com/s/OxWZvrvwLw1JLGxC-dYjMw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "CVE-2026-58882 八字节短信：一条 WAP Push 短信停掉 Android 电话进程的前后",
+        "url": "https://mp.weixin.qq.com/s/8-6_s2LdoZcgnfnFIL7Z7w",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "香港建造业议会50万工人资料遭未授权存取",
+        "url": "https://mp.weixin.qq.com/s/cPyonuXo0EgiHNFleTbVXw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "DeepSeek Harness 遇上渗透测试神级插件 dsh-purge，全网最全保姆级配置与报错排查，来看看到底怎么个事儿！",
+        "url": "https://mp.weixin.qq.com/s/8ecHYJ-8bZownIfyJkq3Hg",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "Minihunt — 微信小程序 AI 自动化渗透测试平台",
+        "url": "https://mp.weixin.qq.com/s/xIUJ7qRGbyApALT8rfbvug",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "慢雾(SlowMist) 推出 AI 驱动渗透测试服务，以 AI 智能体重塑攻防测试",
+        "url": "https://mp.weixin.qq.com/s/XRf-EzF7Zl8zSAx7-mfTYg",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "51份预警，2 个人：CRA报告义务的真实数据第一次公开",
+        "url": "https://mp.weixin.qq.com/s/_w_5bXvDiP2QuWo5U46V9w",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "「关键漏洞目录」新增「Drupal异常处理不当漏洞」等3个漏洞",
+        "url": "https://mp.weixin.qq.com/s/K0ulfqBavYXyeJQwCOglTw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "四起事件，三起没有漏洞！！！",
+        "url": "https://mp.weixin.qq.com/s/7vVIW4ycvt7GNNwGa7nYmA",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "一条跳转指令被「震」飞：电磁注入打穿 Wyze Cam Pan v3 安全启动，拿到 root",
+        "url": "https://mp.weixin.qq.com/s/DAhu87fjgx_-7iLo9d3Q-A",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "ZERO-X破甲 - AI 客户端破甲 / 免杀 / Shellcode / 渗透 / 逆向 指令注入工具",
+        "url": "https://mp.weixin.qq.com/s/8fSx8f8pIDbeXq_JmZh6Jw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "CVE-2026-114516Etherpad：一个 %5C，为什么能绕过预认证读文件",
+        "url": "https://mp.weixin.qq.com/s/1HflPIfysvK9-HgiM8exIw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "ARTEX: 反向利用自主AI渗透测试平台，实现远程代码执行",
+        "url": "https://mp.weixin.qq.com/s/7C4fzjmIDWMGjw9mRI379w",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "漏洞复现 | 用友U8 CRM biztype.php 存在SQL注入漏洞",
+        "url": "https://mp.weixin.qq.com/s/feBTWgNk52_s0WxB2hdysQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "GeoServer存在远程代码执行漏洞预警",
+        "url": "https://mp.weixin.qq.com/s/wNKXv33Is1oFPBq3rt55Ng",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "11月29日漏洞：113条，路径穿越与 JWT 校验缺陷",
+        "url": "https://mp.weixin.qq.com/s/dN7TdCfOA3_6M29F6-y1Cw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "CVE-2026-123158 | OpenSSH密码认证绕过漏洞",
+        "url": "https://mp.weixin.qq.com/s/lx0owCgnn6SDW8F_JSjfow",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "CVE-2026-125742 | 7-Zip远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s/ZOJdHYVf6K79X7pJ1ZS52w",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "AI 赋能的漏洞播报系统 - ai_bobao",
+        "url": "https://mp.weixin.qq.com/s/q3MLniNNwrb2ApYHO3PqHQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "内网渗透 Hash 传递攻击：不破明文密码，直接换 SYSTEM 会话",
+        "url": "https://mp.weixin.qq.com/s/2iJ8V994fzfSG8_nu1snYQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "从外网打到第三层：一次三层网络综合渗透靶场的完整复盘",
+        "url": "https://mp.weixin.qq.com/s/MaXcM4o_OMbXoeqhLxjaig",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "聊聊我是怎么\\\"误打误撞\\\"走进网安，干的渗透岗出来的",
+        "url": "https://mp.weixin.qq.com/s/LX8v8BjdSbZC0b90Lfc9Dw",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "从对抗到出洞：某金融 APP 实战渗透，Frida 绕过检测，RPC+Flask+AutoDecoder 还原加密报文",
+        "url": "https://mp.weixin.qq.com/s/phrd0UXZxS5aAYaaWCMljA",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "警惕“补丁风暴”丨永信至诚「数字风洞」为关基系统漏洞修复把好上线关",
+        "url": "https://mp.weixin.qq.com/s/tPfqJunWTxfJpRcPK-6LzQ",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    },
+    {
+        "title": "JS 逆向实战：绕过全站加密签名，从验证码爆破到 SQL 注入",
+        "url": "https://mp.weixin.qq.com/s/Z2hJaGnsi1gQ3lppmzwDbA",
+        "source": "Doonsec",
+        "date_added": "2026-11-30"
+    }
+]
