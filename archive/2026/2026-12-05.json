@@ -1,0 +1,62 @@
+[
+    {
+        "title": "] [【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [vBulletin2Shell：无需登录即可运行命令的严重漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=2&sn=f802a8346e78796f852bebe46a9c088b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [PLC2Shell: CODESYS 严重漏洞可使黑客无需密码即可接管工业控制器",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=1&sn=3606b51285994558899a29d66586cec5",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [安全热点周报：黑客利用 WP Rocket 严重漏洞入侵 WordPress 网站，无需认证即可远程执行代码",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [供应链安全威胁档案周报——W49",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [【安全圈】Linux内核21年漏洞：IPv6包绕过防火墙",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=3&sn=5eaaa16aaf202e262bb5707bca740cf2",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [CNVD第47期周报：0day漏洞占比达77%；AWS监测AI系统成增长最快攻击目标，利用尝试一年增约800%｜牛览",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=2&sn=a0419cc26ab21e45907f54d0d0831fca",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    },
+    {
+        "title": "] [抖音生活服务反爬专测上线！漏洞奖金1000元起步！",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-05"
+    }
+]
