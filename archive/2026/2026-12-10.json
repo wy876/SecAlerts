@@ -1,0 +1,116 @@
+[
+    {
+        "title": "] [【已复现】Microsoft IIS ASP.NET 远程代码执行漏洞（CVE-2026-142748）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [漏洞通告 | .NET Framework 远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509123&idx=1&sn=8b292a074b19caf8269d6db96b807aca",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【安全更新】微软12月安全更新多个产品高危漏洞通告：部分在野利用与PoC公开",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=2&sn=e060fb8c190e12695ecd07cfb74ccd11",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【漏洞通告】Microsoft .NET Framework远程代码执行漏洞（CVE-2026-142748）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [Linux 两周披露2300余条CVE，近9年前的TCP漏洞仍可被利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=3&sn=b83b24518bbcba8c34a92601e3b41101",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [Ivanti 提醒注意 ITSM 满分 RCE 漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527922&idx=1&sn=3c27af1327680d6278db148a53af39db",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [ASP.NET Framework 远程执行代码漏洞（CVE-2026-142748）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5MzY2MzM0Mw==&mid=2247486438&idx=1&sn=972fcdfedac327db6376c92bde5dc8ea",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【漏洞提示】NemesIIS（CVE-2026-142748）：IIS + ASP.NET Framework 未授权远程代码执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【漏洞通告】.NET Framework 远程代码执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【漏洞通告】.NET Framework 远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [微软12月补丁日多个产品安全漏洞风险通告：1个在野利用、54个紧急漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508359&idx=1&sn=2b143c89b074af865fc8811f2cbd7d22",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【安全圈】微软单月修1541个漏洞：补丁星期二纪录再刷新",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080276&idx=2&sn=bf2c37216810b4ff6c8824d52c4a3d67",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【安全圈】22万台安卓出厂预装后门：恢复出厂设置也删不掉",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080276&idx=1&sn=35fcaef0570057aae45b0fa7b81792c3",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [AI 编程智能体遭提示注入：域名诱导推送全部分支与标签",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190305&idx=1&sn=73cbeb7f18c816686ca32865360cbacd",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [“扫地僧”现世，国产大模型实现漏洞从“发现”到“利用”的关键跃升",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269126&idx=1&sn=2838ca364d84c9068e614ec3c3e6e225",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [2026-12微软漏洞通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539290&idx=2&sn=00a1a397564b7dae3e09cd70a740b755",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [雷神众测漏洞周报2026.11.30-2026.12.6",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504051&idx=1&sn=1f9df0fdb5137a505cd70c21cf232605",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Microsoft IIS ASP.NET远程代码执行漏洞(CVE-2026-142748)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    },
+    {
+        "title": "] [微软补丁日安全通告|12月份",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526640&idx=1&sn=cb9d208847564ca5d65a164568af5807",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-10"
+    }
+]
