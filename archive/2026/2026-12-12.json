@@ -1,0 +1,98 @@
+[
+    {
+        "title": "] [【漏洞通告】Apache HTTP Server远程代码执行漏洞（CVE-2026-137827）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [【已复现】Microsoft IIS远程代码执行漏洞（CVE-2026-105519）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [微软再发紧急补丁！IIS 远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521762&idx=1&sn=35e71a71f48eca4a343a298e3237771e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [【在野利用，已复现】Microsoft IIS 远程代码执行漏洞(CVE-2026-105519)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [Palo Alto: PAN-OS 新漏洞已遭活跃利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=3&sn=2cb8d53ed8aad474abb0341c01d99614",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [Fortinet：FortiManager 严重漏洞已遭利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=2&sn=7a7a18b03c6b81cc9438d585064464f1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [微软紧急修复已遭利用的 IIS 新 0day",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=1&sn=d322e8c11a865597a56613261b3f3007",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [【火绒安全周报】雀巢公司疑遭网络攻击/HashiCorp遭供应链攻击",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=3&sn=feb6e288d3623e8656095676be0fe504",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [安全通告│请速安装补丁——微软.NET与IIS高危漏洞风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=1&sn=52025875631b3c99c65b635c8cc840c0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Apache HTTP Server mod_http2堆破坏漏洞（CVE-2026-137827）的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497179&idx=1&sn=fd65705b9a42ac56f399d66a3108a35b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [ARTEX打出这么多RCE，咋整？",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188897&idx=1&sn=57aa95f235b973a89fce76ed678cf7d2",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [关于Microsoft .NET Framework存在远程代码执行漏洞的安全公告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502729&idx=1&sn=66ff8add578fc87eaec117204814c690",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [ARTEX打出这么多RCE，咋整？",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544760&idx=2&sn=6f382f8d1ada2b37f7bc22f8d744e8f1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [【漏洞通告】Microsoft IIS路径等价解析不当漏洞(CVE-2026-105519)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=2&sn=cd6210c8a8cfc80273c8fa7c7c2a87fc",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    },
+    {
+        "title": "] [【漏洞通告】Windows HTTP.sys越界读取漏洞(CVE-2026-145705)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=1&sn=a84231ec75641ba8136374908f967e26",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-12"
+    }
+]
