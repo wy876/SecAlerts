@@ -1,0 +1,74 @@
+[
+    {
+        "title": "] [已复现！Mac OS 日志身份校验缺陷导致本地权限提升漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509159&idx=1&sn=3fab1bda7e049ffc47fc176da41c3d04",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [【漏洞通告】Linux内核TCP权限提升漏洞（CVE-2026-143204）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494533&idx=1&sn=48c8c064ef1dd95394db45d54e5f6093",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [微软IIS漏洞引发AI攻击“狂欢”，美国近百个政府机构受影响",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517033&idx=1&sn=94e710b839a1a7676de2eb1ff3cd3f01",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [TeamViewer满分漏洞CVE-2026-125690修复指南",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486494&idx=1&sn=fd732fb640a590872ce07336d3168595",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [攻击者利用NemesIIS漏洞，13小时入侵80余台美国政府服务器",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505818&idx=1&sn=5341735c9fdd40148e8a0cf26c813ae1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [【已复现】Linux Kernel 本地权限提升漏洞(CVE-2026-143204)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508425&idx=1&sn=6c10710444b873c793b32cb6aaa887a0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [Skill 安全的“阿喀琉斯之踵”，JADE揭露Hook中的恶意代码注入风险",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500597&idx=1&sn=2fe15e477be09a8b5cee0135da0d4c19",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Linux Kernel本地权限提升漏洞(CVE-2026-143204)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497195&idx=1&sn=c7a719c710e598bc3dec4ab6bd56f6a9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [【漏洞通告】Linux kernel TCP 套接字状态转换 UAF 漏洞(CVE-2026-143204)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526720&idx=1&sn=f3928de24c6f0d270561bccb19b56659",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [IIS2BLEED：Windows 中的 HTTP/2 崩溃漏洞如何演变为 IIS 上的远程代码执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487149&idx=1&sn=8b26f6bd00426c6f9e2bf8cf2451e6b1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [CNVD漏洞周报2026年第49期",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502731&idx=1&sn=1758d8868ed066fc0728353975bb3fb8",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    },
+    {
+        "title": "] [NemesIIS漏洞在野扩散加剧，360终端安全智能体打造RASP专项拦截能力",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587417&idx=2&sn=3208ed2b80dd608aaf3b6ee5f7df75fd",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-16"
+    }
+]
