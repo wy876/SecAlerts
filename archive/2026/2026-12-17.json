@@ -1,0 +1,74 @@
+[
+    {
+        "title": "] [【二次更新】NemesIIS 多环境复现与检测处置（CVE-2026-142748）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=2&sn=dedb37fac7958214ebc8b8ceb0cd97e5",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [【已复现】Oracle Database 预认证远程代码执行漏洞（CVE-2026-127507）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [已复现！Oracle Database Server XML Database 组件 远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [潜伏24年的Oracle数据库漏洞曝光：无需登录即可执行系统命令，CVSS评分9.8",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625394&idx=2&sn=0ce8e5c9174a01eda5ac39300c893f0a",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [Oracle24Shell：Oracle Database默认配置中隐藏24年的认证前远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490137&idx=1&sn=61a911ac9aa8e64764929e06ed79dc5f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [Citrix NetScaler 严重漏洞已遭 AI 智能体利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=2&sn=6ccef22b169041f52d085163175ed94e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [Hex 供应链攻击通过GitHub Actions 公开日志窃取生产机密",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=1&sn=40c18fdc07ae59748d1c86f3d759d781",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [【漏洞通告】Oracle Database Server远程代码执行漏洞（CVE-2026-127507）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494538&idx=1&sn=e64dba14d76bb42f0a932ba0cb4a283c",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [vCenter 认证绕过漏洞 CVE-2026-123903 已被在野利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486504&idx=1&sn=d8741ef09b3e21ead1f77945ad08ea16",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [【漏洞通告】Oracle Database Server XML DB 认证解析越界写入致未授权远程代码执行漏洞(CVE-2026-127507)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526730&idx=1&sn=189736cff30aea9447bb988dc6101d8b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [【已复现】Oracle24Shell——Oracle Database Server 远程代码执行漏洞(CVE-2026-127507)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508439&idx=1&sn=a3505e52e2915ffd2c966cbc8356a3cb",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Oracle Database XML DB预认证远程代码执行漏洞Oracle24Shell（CVE-2026-127507）的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497201&idx=1&sn=6c7b8a5242e58467aef9a5243afc3e13",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-17"
+    }
+]
