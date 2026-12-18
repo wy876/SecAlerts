@@ -1,0 +1,116 @@
+[
+    {
+        "title": "] [欧盟CERT紧急预警：圣诞假期政府将遭遇大规模AI攻击",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517054&idx=2&sn=090bb9ac3a6fbbd71da3be748291b559",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517054&idx=1&sn=070d3f8f700b940a6650aa00844b6b5b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [Oracle24Shell：已存在24年的数据库漏洞，可导致RCE",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527974&idx=1&sn=f1e57d9135899e1d7f16038d0c3f51d9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [针对安卓WeChat的零点击exploit链路：一条好友请求完成远程代码执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190479&idx=1&sn=dcf711341c45c8b8638f6ca5f141d3ad",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【已复现】Linux内核kTLS权限提升漏洞（CVE-2026-145930）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494551&idx=1&sn=81fc14019720e02ef8eb1ee047bfd91e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [思科防火墙最高危漏洞 CVE-2026-131524 预",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486521&idx=1&sn=f93f9324e8725102b4f60c604211a555",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [思科防火墙最高危漏洞 CVE-2026-131524 预警",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486511&idx=1&sn=dcdb8115c628e6a46c5c3d31f2760568",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [Cisco确认ASA和FTD防火墙0-Day漏洞遭在野利用，攻击者可获取Root权限",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625462&idx=2&sn=024ac57f05ec3632d3441b138881767f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【安全圈】Linux内核Dirty Wrap曝提权漏洞：本地用户可Root并逃逸Docker",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=2&sn=cae4967a4ec163b7b914c0e72aa5a6db",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【安全圈】潜伏24年的Oracle数据库漏洞：无账号即可远程执行服务器命令",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=1&sn=73628f0ac6c7e260a7a9030412c3375c",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [谷歌发布网安专用模型 Gemini Titanium，48 小时报告逾百个零日漏洞；英伟达暂停向中国出货四款合规 AI 芯片，取消 256 卡整柜方案｜牛览",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=2&sn=6f7d7cd0851066bb5705c0facdab2e69",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [被标记的MCP服务中，22%涉及提示注入或工具投毒；接入前先看这八条",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=1&sn=30c07ea0f0c20dc2b9d1e5b8802ed755",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【已复现】Linux Kernel TLS \"DirtyWrap\" 本地权限提升漏洞风险通告（CVE-2026-145930）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498372&idx=1&sn=0b08d78fbde9b8d4b6f1f3567c0f222e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【已复现】Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞(CVE-2026-145930)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508450&idx=1&sn=3e6e34ef9934761c88abd03d2a518f68",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [第二届OpenHarmony CTF智能漏洞挖掘赛决赛即将开启！",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDU3MjExNw==&mid=2247516813&idx=1&sn=17a2bc859f146b743c6c72c0a215d7ff",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【漏洞通告】Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞(CVE-2026-145930)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526741&idx=1&sn=af54de54091ff5ceeb908fc739b13b74",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [新厂商火速入驻！漏洞挖宝新地图已解锁，白帽子们速来开团",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU4MjEwNzMzMg==&mid=2247494924&idx=1&sn=595413474393f0313eb2e74d5d53ebad",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Linux Kernel Dirty Wrap本地权限提升漏洞(CVE-2026-145930)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497204&idx=1&sn=2a02d180e73893dfebf71adcf381c07a",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    },
+    {
+        "title": "] [NemesIIS漏洞：一条 GET 打穿 IIS，文末附解决方案",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzUyOTkwNTQ5Mg==&mid=2247489523&idx=1&sn=49ac44b02ebd883f791590ab26427d80",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-18"
+    }
+]
