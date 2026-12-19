@@ -1,0 +1,92 @@
+[
+    {
+        "title": "] [【已复现】PHP多个高危漏洞（CVE-2026-128988/CVE-2026-150630/CVE-2026-150691/CVE-2026-151070/CVE-2026-151113）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494556&idx=1&sn=86b81bba0e8fc42b3c2058a03987f240",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [FortiWeb 严重漏洞被用于创建恶意管理员账号",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=2&sn=19670df65bf0b3a1eb522e2e1fb15a4d",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [PHP 修复5个严重漏洞，含已存在数十年之久的命令执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=1&sn=8803e53825c4b32ffcd158bc9db1ffa0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [两小时迭代7个版本，AI把供应链攻击做成流水线",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791267&idx=1&sn=df72918de80dc388c6826800624bb384",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [【已复现、非默认配置】PHP多个严重漏洞安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508465&idx=1&sn=39339c38637b5521028c569f96df5805",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [四川大学、清华大学、南洋理工大学等 | 基于大语言模型的自动化渗透测试系统化梳理与实证研究",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496269&idx=1&sn=4fdedec1513c346cc5bd01af8cb8c952",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [CVSS满分10分！思科防火墙远程代码执行漏洞已遭在野利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544846&idx=1&sn=977178acde1f029674b9228215646dcd",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [【火绒安全周报】国家网络安全通报中心发布预警/美国司法部遭黑客入侵",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539499&idx=3&sn=4dc302a0809aac6343be5cff7ccd5dc8",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [国际化出行专项｜漏洞征集开启",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909660&idx=1&sn=56dfdf3a340491e4cf951b32c33ed466",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [拒绝“伪高分”漏洞，斗象XVI情报新增“可利用性评分”",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495634&idx=1&sn=3c031cb5508f23ba6b893bef2cd4cef7",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [【漏洞通告】Node.js JSON.parse() 释放后重用致远程代码执行漏洞(CVE-2026-143945)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=2&sn=462593ed8160b5f0f524c060371dcc39",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [【漏洞通告】PHP 多个安全漏洞(CVE-2026-150630、CVE-2026-151113、CVE-2026-151070、CVE-2026-150691、CVE-2026-150691)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=1&sn=113d2c85b1406462f08b61174c74fd7f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于PHP多个远程代码执行漏洞的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497212&idx=1&sn=77cd3ee692f5bf02a8fa4b08563003e6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [[AI安全论文] (57)UsenixSec26 AttriGuard：通过工具调用的因果归因抵御LLM智能体中的间接提示注入",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTM5ODU2Mg==&mid=2247503503&idx=1&sn=4d605d0ce0e04bbb5d8a7ddfdc7285c6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    },
+    {
+        "title": "] [【安全圈】加个好友就被黑？微信零点击RCE链由AI打造",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080394&idx=2&sn=e84b8300290816372dd26df9de1b8449",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-19"
+    }
+]
