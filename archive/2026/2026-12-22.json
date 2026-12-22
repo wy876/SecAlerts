@@ -1,0 +1,68 @@
+[
+    {
+        "title": "] [ServiceNow AI 平台严重漏洞可导致未认证代码执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791332&idx=1&sn=544ac5799292034fc922251f48a3af3e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [红队实战利器：RapidDNS CLI + Nuclei/Httpx 打造自动化漏洞挖掘流水线",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [AI自动化漏洞挖掘赚取赏金实战（一）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [【安全圈】Keychron官网下载链接被投毒：官方至今零安全公告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080450&idx=3&sn=f17cc997a4a6e5093965dc1efe1beac7",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [国家安全部披露178个机构官网被注入恶意代码；国家数据局就数据基础设施建设行动计划征求意见，设“安全护航行动” ｜牛览",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [上周关注度较高的产品安全漏洞(20261214-20261220)",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    },
+    {
+        "title": "] [CNVD漏洞周报2026年第50期",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-22"
+    }
+]
