@@ -1,0 +1,98 @@
+[
+    {
+        "title": "] [已复现！Samba svcctl RPC 服务未授权堆内存信息泄露漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509193&idx=1&sn=4a7fcff96c86a129fe0452a5d7434041",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [【已复现】Cisco ASA/FTD 未认证 VPN Web 远程代码执行漏洞（CVE-2026-131524）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [苹果修补 iPhone 零日漏洞：疑已在定向攻击中被利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=2&sn=a5481e89bb03f4a29e943e21c7241eb6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [雷神众测漏洞周报2026.12.14-2026.12.20",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504065&idx=1&sn=1f71d7942b0ab79fa9dea9a73bef6cb7",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [Keycloak 认证绕过漏洞 CVE-2026-127227 分",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486583&idx=1&sn=e04c6d093416115693cf1ca0de8bacf4",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [Keycloak 认证绕过漏洞 CVE-2026-127227 分析与修复",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486577&idx=1&sn=c13cbd2874e7317416262f36a9d103e9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [【漏洞通告】Samba svcctl RPC信息泄露漏洞（CVE-2026-125632）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494561&idx=1&sn=4a216375a8a0dd49bf54c547b058e1ea",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [【已复现RCE、在野利用】Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞(CVE-2026-131524)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [苹果修复疑遭针对性攻击的 iPhone 0day 漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=2&sn=d1e1e0abb7cb46a51a834550663a06a1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [Barracuda ESG 新0day已遭利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=1&sn=48d53a3557b2bca169d69f5ca0b16b40",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495639&idx=1&sn=6aa803d2898b9348aee77c9d6e733fd0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [可信域名下发的恶意脚本：Optimizely 供应链投毒事件复盘",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498395&idx=1&sn=3b00f9b1ee4c09595bc90b88624ee913",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [CNVD漏洞周报2026年第50期",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502760&idx=1&sn=e9b35659be1ecc89cf94982ff19809e1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [【安全圈】9.8分Samba信息泄露：匿名就能读走内存里的凭据",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=2&sn=bec4975ce71a24f09410d3089f758b85",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [【安全圈】OpenWrt 修13年高危漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=1&sn=08b739fee25ce7fe0599e4a38df2f0ce",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Samba未授权堆内存信息泄露漏洞(CVE-2026-125632)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497219&idx=1&sn=2b69a78ff81138bae2636346ede89cdf",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-23"
+    }
+]
