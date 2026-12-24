@@ -1,0 +1,44 @@
+[
+    {
+        "title": "] [【漏洞通告】Webmin身份验证绕过漏洞（CVE-2026-156569）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=2&sn=7a1f690d7216552158bae55916361d1e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    },
+    {
+        "title": "] [【漏洞通告】OpenWrt uhttpd远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=1&sn=eff2750355f3e7a2e0e9cc792481e51c",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    },
+    {
+        "title": "] [OpenWrt路由器 web 接口漏洞已存在13年，可获得 root 权限",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528020&idx=1&sn=65041475bb8c3c3de2451fdcac1013f6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    },
+    {
+        "title": "] [新加坡国立大学、南洋理工大学、新加坡管理大学、天津大学等 | I2R-BENCH：LLM自动化渗透测试距离人类专家还有多远？",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496306&idx=1&sn=06405111dfca5e1e0d9207802cd30fcd",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    },
+    {
+        "title": "] [【安全圈】勒索苹果却被客服要求走漏洞流程，黑客被迫晒样本",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080473&idx=2&sn=e31afa07a640e7648616f8afa34b3d7f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    },
+    {
+        "title": "] [【已复现】Webmin 未授权认证绕过漏洞(CVE-2026-156569)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508506&idx=1&sn=29788290767bf95a13154c7f10b61d05",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    },
+    {
+        "title": "] [【漏洞通告】Samba svcctl RPC 服务未授权堆内存泄露漏洞(CVE-2026-125632)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526760&idx=1&sn=6bc61f155815f66db7d80798c2b55d01",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-24"
+    }
+]
