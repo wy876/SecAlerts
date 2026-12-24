@@ -40,5 +40,11 @@
         "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526760&idx=1&sn=6bc61f155815f66db7d80798c2b55d01",
         "source": "BruceFeIix",
         "date_added": "2026-12-24"
+    },
+    {
+        "title": "用 OpenWrt 路由器复现 CVE-2026-114015：mitmcap 的长期静默 MITM 抓包实践",
+        "url": "https://mrxn.net/jswz/mitmcap-CVE-2026-114015.html",
+        "source": "MRXN",
+        "date_added": "2026-12-24"
     }
 ]
