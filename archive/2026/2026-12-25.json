@@ -1,0 +1,74 @@
+[
+    {
+        "title": "] [已复现！OpenWrt uhttpd 内存破坏导致远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509198&idx=1&sn=f1b0baef06bf8fcabd86172866bd71d6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [iOS备份零日CVE-2026-145459：原理与修复",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486602&idx=1&sn=6970afa5d2fdc0eb46ead3062e8ebc4f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [InfraTrust 提醒注意已遭AI智能体攻击的网络设备漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528030&idx=2&sn=a274f9b4f063aeecf46c7e3dff2282cd",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [Grafana 修复严重的 SQL Expressions 漏洞，可使 Viewer 用户执行任意代码",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528030&idx=1&sn=9d3b331413a66258685a5ec2e477e1a9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [今日更新2节！0day 11：主流企业防火墙漏洞挖掘",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625601&idx=3&sn=f7479b539428e0f34903c28dce604199",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [Anthropic公布AI安全扫描成果：两个月提交8.5万份漏洞报告，推动修复超2.1万个问题",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625601&idx=2&sn=b2b1f0076510334575a04e5168872c3a",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [【已复现】OpenWrt uhttpd 未认证堆损坏远程代码执行漏洞(QVD-2026-137610)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508521&idx=1&sn=9e3cc30f32b66c2e23e3dc90c67e2bb6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [首轮861次模拟攻击注入，0次被人工标记：METR复盘Anthropic内部智能体控制缺口",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521889&idx=1&sn=1b1cae3f1922650cb61b5b5b32e8a09e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [漏洞利用成功率达82.7%，OpenAI推出网络安全垂域大模型GPT-6.2 Cyber",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544918&idx=1&sn=6da4478832f1116cf6e039b6617eec28",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [【漏洞通告】 MongoDB Ops Manager 密码重置功能大小写处理不当漏洞(CVE-2026-155101)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526773&idx=2&sn=7d6628f1e0c4e9d3e6b55d8f2170439e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [【漏洞通告】Grafana SQL 表达式递归 CTE 条件竞争内存破坏漏洞(CVE-2026-142621)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526773&idx=1&sn=88b1b976a101b821f24837045d6bc7cf",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    },
+    {
+        "title": "] [信通院测评最高级！｜问境 AgentAI如何把偶发越权风险变成可复测的回归用例？",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA3NzE2ODk1Mg==&mid=2647801762&idx=1&sn=6d2ea8a4ef11a58c44dbcb528e57379e",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-25"
+    }
+]
