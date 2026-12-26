@@ -1,0 +1,80 @@
+[
+    {
+        "title": "] [已复现！金蝶云苍穹未授权远程命令执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [原创漏洞 | 金蝶EAS Cloud 文件上传远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [OSS Scanner：AI 扫描开源漏洞的两月成绩单",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486614&idx=1&sn=2010c5644d18e155f3587fb6d3c148e7",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [Debian 软件包里的 anacron 后门：一条潜伏 371 天的 root 执行链",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193170&idx=1&sn=692bb96807fcd0e821ae2a563810d7a9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [招商银行发布声明：不存在客户信息泄露的情况",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517099&idx=1&sn=f712592b1448a94811f16a76e29ed9d8",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [Debian Anacron 后门潜伏一年，可以 root 权限执行隐藏 payload",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528035&idx=2&sn=f660537fe8ff523e18e3ba6c3109f2a2",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [微软分享未修复 Windows SMB 漏洞的缓解措施",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528035&idx=1&sn=7c40299b5d9a45e81c32e5db66162754",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [漏洞利用成功率达82.7%，OpenAI推出网络安",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544950&idx=1&sn=16a080925a6d8f681d85bb97e63e9bb9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [CNNVD一级贡献奖 | 科来以全流量研判能力前置化解威胁风险",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269527&idx=1&sn=a36cf18700f0e3e94330164bf7a683be",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [安全热点周报：苹果修复 iPhone 零日漏洞，该漏洞疑似被用于定向攻击",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508675&idx=1&sn=24aa6262bb655b21fa4b5af8819c3025",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [【安全圈】Trellix HX 三枚严重漏洞遭在野利用：认证绕过与命令执行",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=3&sn=3bf17a992e26eb70062e0c656e1fd0d6",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [【火绒安全周报】国家安全部发文提醒/178家机构官网被注入恶意代码",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539629&idx=3&sn=c0fc8707221b57d7ff004f80928d7b2b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    },
+    {
+        "title": "] [【风险提示】天融信关于OpenWrt uhttpd未授权远程代码执行漏洞的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497227&idx=1&sn=882df5d9919cc1f49aa5ff55332a7de5",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-26"
+    }
+]
