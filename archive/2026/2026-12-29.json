@@ -1,0 +1,74 @@
+[
+    {
+        "title": "] [已复现！Jira ScriptRunner 远程代码执行漏洞（SRJIRA-8436）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [一个 XSS 漏洞，竟然获得 2.6 万漏洞赏金！",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [CVE-2026-126983：SMB签名伪造与防护",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486651&idx=1&sn=1219d0438f3897b862dabd8d06dded9c",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [【已复现】企业资金安全风险需警惕：金蝶 EAS Cloud、云苍穹与云星空多个RCE漏洞通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [关注 | 关于针对人工智能开发环境的复合型木马病毒攻击活动的预警报告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=3&sn=899b17e7234e8f0a85a72a57fdb46102",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [雷神众测漏洞周报2026.12.21-2026.12.27",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504072&idx=1&sn=2424471f85a429aaffb8548823054113",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [【已复现】Vim modeline 命令注入：打开一个文件，就能执行命令",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [【漏洞通告】Vim 命令执行漏洞(CVE-2026-160591)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [漏洞利用 24 小时，修复要 43 天？",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143719&idx=2&sn=8c55add032988d267a3b9a4792c89395",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Vim modeline远程命令执行漏洞(CVE-2026-160591)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [上周关注度较高的产品安全漏洞(20261221-20261227)",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=2&sn=e2e9f37a09241ffbf49c3b8962d33600",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    },
+    {
+        "title": "] [CNVD漏洞周报2026年第51期",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=1&sn=dfc1ae782da661f30f3d9997c7157878",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-29"
+    }
+]
