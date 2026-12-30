@@ -1,0 +1,92 @@
+[
+    {
+        "title": "] [已复现！Apache ActiveMQ Classic 远程代码执行漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [已复现！金蝶EAS银企平台认证绕过漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=1&sn=4844caff9b96ee671e189d1bc2b9d5c1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [安装量超1.01亿次的PHP库曝高危漏洞，空密钥校验缺陷允许伪造签名 XML",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=2&sn=bc4f87c38d24007a1b45651a0a90594b",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [【漏洞通告】Vim任意命令执行漏洞（CVE-2026-160591）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [【漏洞通告】Linux内核Qdisc权限提升漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=1&sn=3952a709178a5983eaa738d53f3744d9",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [58SRC 关于漏洞提交队列调整的公告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [银企直联遭AI攻击损失高达数千万元，公安部紧急预警",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517145&idx=2&sn=e44a250fc4a2c7169a36efec0f2f3c4c",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [一银行个人账户遭未授权转账，上千名客户受影响",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517145&idx=1&sn=0d7a33dca898b285846963844343373d",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [【已复现】Linux Kernel qdisc 本地权限提升漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508775&idx=1&sn=8ddb3fa30f2c21303c56dad21e3a9344",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [新品发布｜海云安发布智乘渗透测试智能体（HiCode PenTest），让 AI 像红队专家一样做自主渗透",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544999&idx=2&sn=269286f37d0d94dfe9763417c30a14b4",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [半夜曝出RCE，一睁眼AI快帮我搞完了",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189058&idx=1&sn=62bc7aeff7ca2d60a8ac091c3c8ac2d7",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [10个漏洞、4次打穿、1条攻击链：银企直联事件完整复现【附检测防护方案】",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852554&idx=1&sn=3251f77dffe75b2342e4f86bbc232a05",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [【漏洞通告】ScriptRunner for Jira 远程代码执行漏洞(SF_2026_47263)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Linux Kernel Qdisc本地权限提升漏洞的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497241&idx=1&sn=29596cff4fa830dcfe0287a6f3b12827",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    },
+    {
+        "title": "] [CNVD漏洞周报2026年第51期",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502771&idx=1&sn=6e3b30734f958a2b20f404cd40cbbf19",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-30"
+    }
+]
