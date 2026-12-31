@@ -1,0 +1,98 @@
+[
+    {
+        "title": "] [已复现！Linux Kernel IPv6 防火墙绕过漏洞（CVE-2026-157642）",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509243&idx=1&sn=78c982eb6e12aa9ff4c644d2b73098f5",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [UI-TARS 满分漏洞与 MCP 服务加固",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486684&idx=2&sn=1f2a46ad003429f914c3bc4049098e82",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [字节跳动某智能体项目严重漏洞已遭真实利用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517157&idx=2&sn=4bfc75f2f546afedcf9397f341bbe6f1",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【已复现】Linux glibc 本地权限提升漏洞（CVE-2026-136270）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493699&idx=1&sn=1c5cdc5d0ca6703e745307d7e922d2dd",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【已复现】Linux Kernel IPv6 防火墙绕过漏洞(CVE-2026-157642)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508841&idx=2&sn=ddf2ac8bff0b7f30ee777cbe56b61909",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【已复现】GNU C Library（glibc）本地权限提升漏洞(CVE-2026-136270)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508841&idx=1&sn=737207d559a39bba05711ba2ca518e1d",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【漏洞通告】金蝶EAS银企平台身份验证绕过漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494593&idx=1&sn=19155be730edce16d3a064904de265b7",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [埋藏26年的glibc漏洞，本地用户可在多数主流Linux发行版获取Root权限",
+        "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625817&idx=2&sn=f0e24a7d4a0345d87de4fbd5810eb488",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【安全通告】Linux Kernel TCP/IP \"ConfusedTCP\" 类型混淆漏洞风险通告（CVE-2026-157840）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498431&idx=1&sn=9adde27bb1c083ae8c814fb27ec34895",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [PaperCut 紧急修复已遭利用的多个漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528063&idx=1&sn=8aaef4afd9320490ca47d07871c4bade",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【安全圈】华硕239款笔记本触控板驱动提权：官方拒修，建议停用",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080554&idx=1&sn=be5161ff4de9823f4636b11585502d05",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [纵观2026，最该重新理解的漏洞常识",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189069&idx=1&sn=22a34123f339c75eed51effea69fa692",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [AI安全案例分析｜PyMilvus遭供应链投毒，官方SDK暗藏凭据窃取代码",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkyMTI0NjA3OA==&mid=2247495967&idx=1&sn=a3e662c590050a7b235f208e9368b564",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [字节开源 AI 工具爆出满分漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506779&idx=1&sn=e0d05e92d2e8cfa681ca6f06bdde49be",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【漏洞通告】金蝶 EAS 银企平台认证绕过漏洞(SF_2026_47265)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526812&idx=1&sn=affadc8e39607537e28a0229a3c7d446",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于glibc本地权限提升漏洞(CVE-2026-136270)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497251&idx=1&sn=c4e2b1b27512ebed423916b94fef4391",
+        "source": "BruceFeIix",
+        "date_added": "2026-12-31"
+    }
+]
