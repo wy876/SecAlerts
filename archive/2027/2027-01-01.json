@@ -1,0 +1,80 @@
+[
+    {
+        "title": "] [AI 开发环境木马预警：排查与加固",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486701&idx=1&sn=f218482ae48e263eb26e35c501c1acc3",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [开源组件 Apache Axis 漏洞成远程入口，Citrix CEM 数据被盗",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=2&sn=7b2eaa3c92d6ce3237b839821a68726b",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [Ubiquiti 修复多个严重的认证绕过漏洞",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=1&sn=c0931f9d7fcb61e062b27b13729294fc",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [征稿通知 | ASE Journal 特刊：大模型供应链分析",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496332&idx=1&sn=c29446f128d42b23d6fe27d704e1a6d3",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [安全热点周报：黑客利用 Halo2Shell 漏洞攻击未打补丁的自托管 HaloPSA 服务器",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=2&sn=ca27ae654806077ed71cf4b981ffa869",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [【已复现】Linux Kernel TCP/IP ConfusedTCP 内存破坏漏洞(CVE-2026-157840)安全风险通告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=1&sn=8fb212544286fd72806de06131f67458",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [【风险提示-已复现】天融信关于Linux内核远程内存破坏漏洞(CVE-2026-157840)的风险提示",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497256&idx=1&sn=391d1eaf6f42fa0fc41eca893ba662ed",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [高危预警：iPhone点网页被控，短信相册全外泄",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506404&idx=1&sn=60c0175bdb114d7f1d798712b84163f2",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [关于暂停接收「开发者APP恶意行为」漏洞报告的公告",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495161&idx=1&sn=74b1ca11ab8093004c56b5837b4af4f9",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [安全不该是免费的鸡蛋",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDAyNjQwNg==&mid=2456099402&idx=1&sn=37cbcfe89c4c19b75ca44354f6910364",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [【漏洞通告】Linux kernel 双栈 ICMP 内存破坏漏洞(CVE-2026-157840)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=3&sn=3724660a9e701e08cd96b1b0ad65961f",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [【漏洞通告】Linux kernel IPv6 防火墙绕过漏洞(CVE-2026-157642)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=2&sn=acb72e36928a68d6fa56b60070b64b3a",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    },
+    {
+        "title": "] [【漏洞通告】Linux glibc OUTPUT_CHARSET 环境变量本地提权漏洞(CVE-2026-136270)",
+        "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=1&sn=7247985435ac0a21dc8f9df8cc5c8a47",
+        "source": "BruceFeIix",
+        "date_added": "2027-01-01"
+    }
+]
